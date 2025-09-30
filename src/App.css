@@ -1,0 +1,21 @@
+.header-container{
+  background: rgb(197, 41, 41);
+}
+  .header-container a{
+    color: azure !important;
+  }
+  .header-container a.active{
+    color: azure;
+    font-weight: bold;
+  }
+
+  .navbar-nav{
+    position: absolute;
+    right: 0;
+  }
+  .service-container{
+    background: red;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  
