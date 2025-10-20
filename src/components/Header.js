@@ -14,7 +14,7 @@ const Header = () => {
             <Link class="nav-link" aria-current="page" to={'/'}>Home</Link>
             <Link class="nav-link" to={'/our-team'}>Our Team</Link>
             <Link class="nav-link" to={'/about'}>About</Link>
-            <Link class="nav-link" to="#">Contact</Link>
+            <Link class="nav-link" to={'/contact'}>Contact</Link>
           </div>
         </div>
       </div>

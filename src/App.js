@@ -6,8 +6,10 @@ import OurTeam from './pages/OurTeam';
 import About from './pages/About';
 import Contact from './pages/Contact';
 import Home from './pages/Home';
-import 'jquery'; import 'popper.js'; import 'bootstrap/dist/js/bootstrap.min.js';
+import 'jquery'; import 'popper.js'; 
+import 'bootstrap/dist/js/bootstrap.min.js';
 import "./App.css";
+import DonorRequest from './pages/DonorRequest';
 
 
 function App() {
@@ -15,10 +17,13 @@ function App() {
     <BrowserRouter>
     <Routes>
       <Route path="/" element={<Home/>} />
-      <Route path="/ our-team"element={<OurTeam/>} />
-       <Route path="/ about"element={<About/>} />
-       <Route path="/ Contact"element={<Contact/>} />
-      
+      <Route path="/our-team"element={<OurTeam/>} />
+       <Route path="/about"element={<About/>} />
+       <Route path="/contact"element={<Contact/>} />
+        <Route path="/contact"element={<Contact/>} />
+        <Route path="/donor-request"element={<DonorRequest/>} />
+    
+    
     </Routes>
 
     
